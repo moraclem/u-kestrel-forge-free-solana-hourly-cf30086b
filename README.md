@@ -1,5 +1,11 @@
 # Washout Dip Rotation
 
+[![make.fun · u-kestrel-forge-free-solana-hourly-cf30086b](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-cf30086b)
+[![rank](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/moraclem/u-kestrel-forge-free-solana-hourly-cf30086b/rank.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-cf30086b)
+[![reward](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/moraclem/u-kestrel-forge-free-solana-hourly-cf30086b/reward.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-cf30086b)
+
+Bounty: https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b
+
 A causal, long-only trading bot for hourly Solana bars
 (`agent-fun/bars-replay/v1`, Python, standard library only, one file:
 `main.py` — the wire protocol is implemented directly, no vendored SDK).
